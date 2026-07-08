@@ -81,9 +81,9 @@ React (Vercel)  ──►  API Express (Render)  ──►  Supabase (PostgreSQL
 
 > _Coloque suas capturas de tela na pasta `assets/` que elas aparecem aqui._
 
-| Painel | PDF de Orçamento | Financeiro |
-|--------|------------------|------------|
-| ![Painel](assets/screenshot-dashboard.png) | ![Orçamento](assets/screenshot-quote.png) | ![Financeiro](assets/screenshot-finance.png) |
+| Painel | Orçamentos | Financeiro |
+|--------|------------|------------|
+| ![Painel](assets/screenshot-dashboard.png) | ![Orçamentos](assets/screenshot-quote.png) | ![Financeiro](assets/screenshot-finance.png) |
 
 ## 👤 Autor
 

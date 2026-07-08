@@ -81,9 +81,9 @@ React (Vercel)  ──►  Express API (Render)  ──►  Supabase (PostgreSQL
 
 > _Add your screenshots to the `assets/` folder and they'll show up here._
 
-| Dashboard | Quote PDF | Finance |
-|-----------|-----------|---------|
-| ![Dashboard](assets/screenshot-dashboard.png) | ![Quote](assets/screenshot-quote.png) | ![Finance](assets/screenshot-finance.png) |
+| Dashboard | Quotes | Finance |
+|-----------|--------|---------|
+| ![Dashboard](assets/screenshot-dashboard.png) | ![Quotes](assets/screenshot-quote.png) | ![Finance](assets/screenshot-finance.png) |
 
 ## 👤 Author
 
